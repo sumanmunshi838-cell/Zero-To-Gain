@@ -1,0 +1,7 @@
+{
+  "name": "zerotogain-website",
+  "private": true,
+  "description": "Zero To Gain Education website (static, 3 languages). Build: node build.js -> dist/",
+  "scripts": { "build": "node build.js" },
+  "engines": { "node": ">=18" }
+}

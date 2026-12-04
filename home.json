@@ -1,0 +1,225 @@
+{
+  "hero_kicker": {
+    "bn": "বিদেশে উচ্চশিক্ষা · এডুকেশন কনসালটেন্সি",
+    "en": "Study Abroad · Education Consultancy",
+    "ja": "海外留学 · 教育コンサルタント"
+  },
+  "hero_title": {
+    "bn": "শূন্য থেকে শুরু,\nজাপানে উচ্চশিক্ষার স্বপ্নপূরণ",
+    "en": "Start from zero,\nachieve your dream of studying in Japan",
+    "ja": "ゼロから始めて、\n日本留学の夢をかなえる"
+  },
+  "hero_text": {
+    "bn": "জাপানি ভাষা শিক্ষা থেকে শুরু করে জাপানের ল্যাঙ্গুয়েজ স্কুল, কলেজ ও বিশ্ববিদ্যালয়ে ভর্তি এবং স্টুডেন্ট ভিসা পর্যন্ত — স্বচ্ছ পরামর্শ আর সঠিক প্রক্রিয়ায় প্রতিটি ধাপে আমরা আছি আপনার পাশে।",
+    "en": "From learning Japanese to admission at Japanese language schools, colleges and universities, and through to your student visa — we are with you at every step, with transparent guidance and the right process.",
+    "ja": "日本語学習から、日本の日本語学校・専門学校・大学への入学、そして留学ビザまで。誠実なアドバイスと正しい手続きで、すべてのステップをサポートします。"
+  },
+  "features": [
+    {
+      "icon": "📘",
+      "title": {
+        "bn": "N5 · N4 · N3 কোর্স",
+        "en": "N5 · N4 · N3 Courses",
+        "ja": "N5・N4・N3コース"
+      },
+      "text": {
+        "bn": "একদম শুরু থেকে JLPT/NAT প্রস্তুতি",
+        "en": "From zero to JLPT / NAT readiness",
+        "ja": "ゼロからJLPT・NAT対策まで"
+      }
+    },
+    {
+      "icon": "🇯🇵",
+      "title": {
+        "bn": "জাপান থেকে সরাসরি সাপোর্ট",
+        "en": "Direct support from Japan",
+        "ja": "日本から直接サポート"
+      },
+      "text": {
+        "bn": "স্পিকিং ক্লাসে জাপান থেকে CEO-র সরাসরি সহায়তা",
+        "en": "Speaking support by our CEO in Japan",
+        "ja": "会話クラスは日本在住のCEOが担当"
+      }
+    },
+    {
+      "icon": "🕘",
+      "title": {
+        "bn": "সকাল · বিকাল · অনলাইন",
+        "en": "Morning · Afternoon · Online",
+        "ja": "朝・午後・オンライン"
+      },
+      "text": {
+        "bn": "আপনার সুবিধামতো ব্যাচ বেছে নিন",
+        "en": "Choose the batch that suits you",
+        "ja": "都合の良いクラスを選べます"
+      }
+    },
+    {
+      "icon": "🎓",
+      "title": {
+        "bn": "কোর্স শেষে সার্টিফিকেট",
+        "en": "Certificate on completion",
+        "ja": "修了証書を発行"
+      },
+      "text": {
+        "bn": "প্রতিটি কোর্স সম্পন্ন করলে সার্টিফিকেট প্রদান",
+        "en": "A certificate for every completed course",
+        "ja": "各コース修了時に証書"
+      }
+    }
+  ],
+  "cta_title": {
+    "bn": "জাপানে উচ্চশিক্ষার যাত্রা শুরু হোক আজই",
+    "en": "Start your journey to Japan today",
+    "ja": "今日から日本留学への第一歩を"
+  },
+  "cta_text": {
+    "bn": "ফ্রি কাউন্সেলিংয়ের জন্য অফিসে আসুন, কল করুন অথবা অনলাইনে আবেদন করুন।",
+    "en": "Visit our office, call us, or apply online for free counselling.",
+    "ja": "無料カウンセリングは来校・お電話・オンライン申込で受け付けています。"
+  },
+  "words_title": {
+    "bn": "চলুন কিছু জাপানি শব্দ শিখি",
+    "en": "Let's learn some Japanese words",
+    "ja": "日本語を覚えよう"
+  },
+  "words": [
+    {
+      "jp": "こんにちは",
+      "ro": "Konnichiwa",
+      "mean": {
+        "bn": "হ্যালো / শুভ দুপুর",
+        "en": "Hello / Good afternoon",
+        "ja": "あいさつ"
+      }
+    },
+    {
+      "jp": "ありがとう",
+      "ro": "Arigatō",
+      "mean": {
+        "bn": "ধন্যবাদ",
+        "en": "Thank you",
+        "ja": "ありがとう（感謝）"
+      }
+    },
+    {
+      "jp": "がんばって",
+      "ro": "Ganbatte",
+      "mean": {
+        "bn": "চেষ্টা চালিয়ে যাও!",
+        "en": "Do your best!",
+        "ja": "応援の言葉"
+      }
+    },
+    {
+      "jp": "ゆめ",
+      "ro": "Yume",
+      "mean": {
+        "bn": "স্বপ্ন",
+        "en": "Dream",
+        "ja": "夢"
+      }
+    },
+    {
+      "jp": "がっこう",
+      "ro": "Gakkō",
+      "mean": {
+        "bn": "স্কুল",
+        "en": "School",
+        "ja": "学校"
+      }
+    },
+    {
+      "jp": "にほん",
+      "ro": "Nihon",
+      "mean": {
+        "bn": "জাপান",
+        "en": "Japan",
+        "ja": "日本"
+      }
+    },
+    {
+      "jp": "べんきょう",
+      "ro": "Benkyō",
+      "mean": {
+        "bn": "পড়াশোনা",
+        "en": "Study",
+        "ja": "勉強"
+      }
+    },
+    {
+      "jp": "ともだち",
+      "ro": "Tomodachi",
+      "mean": {
+        "bn": "বন্ধু",
+        "en": "Friend",
+        "ja": "友達"
+      }
+    }
+  ],
+  "why_title": {
+    "bn": "কেন জিরো টু গেইন এডুকেশন?",
+    "en": "Why Zero To Gain Education?",
+    "ja": "ZTGが選ばれる理由"
+  },
+  "why": [
+    {
+      "icon": "🤝",
+      "title": {
+        "bn": "সৎ ও স্বচ্ছ পরামর্শ",
+        "en": "Honest, transparent advice",
+        "ja": "誠実で透明なアドバイス"
+      },
+      "text": {
+        "bn": "মিথ্যা প্রতিশ্রুতি নয় — বাস্তব তথ্য, স্বচ্ছ প্রক্রিয়া ও সঠিক পথ।",
+        "en": "No false promises — real information, a transparent process and the right path.",
+        "ja": "誇大な約束はしません。正しい情報と透明な手続きで。"
+      }
+    },
+    {
+      "icon": "🗾",
+      "title": {
+        "bn": "জাপানে অবস্থানরত নেতৃত্ব",
+        "en": "Leadership based in Japan",
+        "ja": "日本在住のリーダー"
+      },
+      "text": {
+        "bn": "আমাদের CEO নিজে জাপানে থাকেন — বাস্তব অভিজ্ঞতা থেকে গাইডেন্স।",
+        "en": "Our CEO lives in Japan — guidance from real experience.",
+        "ja": "CEO自身が日本在住。実体験に基づく指導。"
+      }
+    },
+    {
+      "icon": "👥",
+      "title": {
+        "bn": "ছোট ব্যাচ, ব্যক্তিগত যত্ন",
+        "en": "Small batches, personal care",
+        "ja": "少人数・きめ細かな指導"
+      },
+      "text": {
+        "bn": "প্রত্যেক শিক্ষার্থীর দিকে আলাদা নজর।",
+        "en": "Individual attention for every student.",
+        "ja": "一人ひとりに目を配ります。"
+      }
+    },
+    {
+      "icon": "🏛️",
+      "title": {
+        "bn": "সরকারি ট্রেড লাইসেন্সপ্রাপ্ত",
+        "en": "Government trade-licensed",
+        "ja": "公的営業許可取得"
+      },
+      "text": {
+        "bn": "মাদারীপুর পৌরসভা থেকে ট্রেড লাইসেন্সপ্রাপ্ত নিবন্ধিত প্রতিষ্ঠান।",
+        "en": "A registered institution holding a trade licence from Madaripur Municipality.",
+        "ja": "マダリプル市の営業許可を受けた登録機関です。"
+      }
+    }
+  ],
+  "video_title": {
+    "bn": "জাপানের পথে এক ঝলক",
+    "en": "A glimpse of the road to Japan",
+    "ja": "日本への道"
+  },
+  "gallery": []
+}

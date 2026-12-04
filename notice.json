@@ -1,0 +1,30 @@
+{
+  "enabled": true,
+  "label": {
+    "bn": "নোটিশ",
+    "en": "NOTICE",
+    "ja": "お知らせ"
+  },
+  "items": [
+    {
+      "bn": "🎌 নতুন ব্যাচে ভর্তি চলছে — N5 ও N4 জাপানি ভাষা কোর্স",
+      "en": "🎌 Admission open for new batches — Japanese N5 & N4 courses",
+      "ja": "🎌 新クラス受付中 — 日本語N5・N4コース"
+    },
+    {
+      "bn": "🌅 সকাল, ☀️ বিকাল ও 💻 অনলাইন ব্যাচ",
+      "en": "🌅 Morning, ☀️ afternoon & 💻 online batches",
+      "ja": "🌅 朝・☀️ 午後・💻 オンラインクラス"
+    },
+    {
+      "bn": "🤝 ফ্রি কাউন্সেলিং — জাপান ও চায়নায় উচ্চশিক্ষার পরামর্শ",
+      "en": "🤝 Free counselling — study in Japan & China",
+      "ja": "🤝 無料カウンセリング — 日本・中国留学のご相談"
+    },
+    {
+      "bn": "📞 বিস্তারিত জানতে কল বা WhatsApp করুন: 01350-861142",
+      "en": "📞 For details call or WhatsApp: +880 1350-861142",
+      "ja": "📞 お問い合わせ：+880 1350-861142（WhatsApp可）"
+    }
+  ]
+}

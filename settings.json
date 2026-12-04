@@ -1,0 +1,69 @@
+{
+  "site_url": "https://zerotogain.pages.dev",
+  "site_name": "Zero To Gain Education",
+  "tagline": {
+    "bn": "Your Gateway to Japan & Global Studies",
+    "en": "Your Gateway to Japan & Global Studies",
+    "ja": "Your Gateway to Japan & Global Studies"
+  },
+  "short_desc": {
+    "bn": "বিদেশে উচ্চশিক্ষা বিষয়ক এডুকেশন কনসালটেন্সি ও জাপানি ভাষা শিক্ষা প্রতিষ্ঠান। জাপানি ভাষা N5, N4, N3 কোর্স, জাপান ও চায়না স্টুডেন্ট ভিসা এবং উচ্চশিক্ষায় স্বচ্ছ পরামর্শ ও পূর্ণ সহায়তা।",
+    "en": "An education consultancy specializing in higher education abroad and a Japanese language institute. Japanese N5, N4 and N3 courses, Japan and China student visas, with transparent guidance and full support.",
+    "ja": "海外留学の教育コンサルタント兼日本語教育機関。日本語N5・N4・N3コース、日本・中国の留学ビザまで、誠実なアドバイスと手厚いサポートを提供します。"
+  },
+  "phone_main": "+8801350861142",
+  "phone_main_display": "+880 1350-861142",
+  "phone_main_label": {
+    "bn": "বাংলাদেশ অফিস (প্রধান নম্বর)",
+    "en": "Bangladesh Office (Main)",
+    "ja": "バングラデシュ本部（代表）"
+  },
+  "phone_japan": "+819062182554",
+  "phone_japan_display": "+81 90-6218-2554",
+  "phone_japan_label": {
+    "bn": "জাপান অফিস (CEO)",
+    "en": "Japan Desk (CEO)",
+    "ja": "日本窓口（CEO）"
+  },
+  "whatsapp_text": {
+    "bn": "আসসালামু আলাইকুম, আমি বিদেশে উচ্চশিক্ষা ও জাপানি ভাষা কোর্স সম্পর্কে জানতে চাই।",
+    "en": "Hello, I would like to know about studying abroad and your Japanese language courses.",
+    "ja": "こんにちは。海外留学と日本語コースについて知りたいです。"
+  },
+  "email": "ztgeducation@gmail.com",
+  "address": {
+    "bn": "পুরাতন বাসস্ট্যান্ড, মাদারীপুর সদর, মাদারীপুর, বাংলাদেশ",
+    "en": "Puran Bus Stand, Madaripur Sadar, Madaripur, Bangladesh",
+    "ja": "バングラデシュ マダリプル県 マダリプル・サダル プラン・バスターミナル"
+  },
+  "hours": {
+    "bn": "শনি – বৃহস্পতি: সকাল ৯টা – বিকেল ৫টা  ·  শুক্রবার বন্ধ",
+    "en": "Saturday – Thursday: 9:00 AM – 5:00 PM  ·  Friday closed",
+    "ja": "土曜〜木曜 9:00〜17:00 ・ 金曜定休"
+  },
+  "facebook": "https://www.facebook.com/share/1F4siYA8t6/",
+  "tiktok": "https://www.tiktok.com/@z.t.g.education",
+  "tinyurl": "https://tinyurl.com/ZeroToGain",
+  "map_link": "https://maps.app.goo.gl/Vvg71wwR9orVd6ru8",
+  "map_lat": "23.166938",
+  "map_lng": "90.198063",
+  "founded": {
+    "bn": "যাত্রা শুরু: আগস্ট ২০২৬",
+    "en": "Established: August 2026",
+    "ja": "設立：2026年8月"
+  },
+  "licence_badge": {
+    "bn": "সরকারি ট্রেড লাইসেন্সপ্রাপ্ত প্রতিষ্ঠান",
+    "en": "Government trade-licensed institution",
+    "ja": "公的営業許可（トレードライセンス）取得機関"
+  },
+  "licence_sub": {
+    "bn": "মাদারীপুর পৌরসভা",
+    "en": "Madaripur Municipality",
+    "ja": "マダリプル市"
+  },
+  "form_endpoint": "https://formsubmit.co/ztgeducation@gmail.com",
+  "google_verification": "",
+  "messenger_link": "",
+  "google_review_link": ""
+}

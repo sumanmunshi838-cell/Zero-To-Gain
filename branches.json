@@ -1,0 +1,72 @@
+{
+  "title": {
+    "bn": "আমাদের শাখাসমূহ",
+    "en": "Our Branches",
+    "ja": "拠点一覧"
+  },
+  "intro": {
+    "bn": "আপনার কাছের শাখায় সরাসরি আসুন অথবা ফোন ও WhatsApp-এ যোগাযোগ করুন। সব শাখায় একই মানের পরামর্শ ও সেবা দেওয়া হয়।",
+    "en": "Visit the branch nearest to you, or reach us by phone or WhatsApp. Every branch offers the same quality of guidance and service.",
+    "ja": "お近くの拠点へお越しいただくか、お電話・WhatsAppでお問い合わせください。すべての拠点で同じ品質のご相談とサービスを提供しています。"
+  },
+  "list": [
+    {
+      "show": true,
+      "type": "head",
+      "name": {
+        "bn": "মাদারীপুর",
+        "en": "Madaripur",
+        "ja": "マダリプル"
+      },
+      "address": {
+        "bn": "পুরাতন বাসস্ট্যান্ড, মাদারীপুর সদর, মাদারীপুর, বাংলাদেশ",
+        "en": "Puran Bus Stand, Madaripur Sadar, Madaripur, Bangladesh",
+        "ja": "バングラデシュ マダリプル県 マダリプル・サダル プラン・バスターミナル"
+      },
+      "phone": "+8801350861142",
+      "phone_display": "+880 1350-861142",
+      "whatsapp": "+8801350861142",
+      "email": "ztgeducation@gmail.com",
+      "hours": {
+        "bn": "শনি – বৃহস্পতি: সকাল ৯টা – বিকেল ৫টা  ·  শুক্রবার বন্ধ",
+        "en": "Saturday – Thursday: 9:00 AM – 5:00 PM  ·  Friday closed",
+        "ja": "土曜〜木曜 9:00〜17:00 ・ 金曜定休"
+      },
+      "manager": {
+        "bn": "",
+        "en": "",
+        "ja": ""
+      },
+      "map_link": "https://maps.app.goo.gl/Vvg71wwR9orVd6ru8"
+    },
+    {
+      "show": false,
+      "type": "branch",
+      "name": {
+        "bn": "ঢাকা শাখা (নমুনা — এখানে শাখার নাম লিখুন)",
+        "en": "Dhaka Branch (sample)",
+        "ja": "ダッカ支部（サンプル）"
+      },
+      "address": {
+        "bn": "এখানে শাখার পূর্ণ ঠিকানা লিখুন",
+        "en": "Full branch address",
+        "ja": "支部の住所"
+      },
+      "phone": "",
+      "phone_display": "",
+      "whatsapp": "",
+      "email": "",
+      "hours": {
+        "bn": "শনি – বৃহস্পতি: সকাল ৯টা – বিকেল ৫টা  ·  শুক্রবার বন্ধ",
+        "en": "Saturday – Thursday: 9:00 AM – 5:00 PM  ·  Friday closed",
+        "ja": "土曜〜木曜 9:00〜17:00 ・ 金曜定休"
+      },
+      "manager": {
+        "bn": "",
+        "en": "",
+        "ja": ""
+      },
+      "map_link": ""
+    }
+  ]
+}

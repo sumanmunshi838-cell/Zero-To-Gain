@@ -1,0 +1,74 @@
+{
+  "photos": [
+    {
+      "file": "osaka-castle.jpg",
+      "title": "Osaka Castle",
+      "author": "DavideGorla",
+      "license": "CC BY 2.0",
+      "url": "https://www.flickr.com/photos/66321334@N00/10105700265"
+    },
+    {
+      "file": "japan-university.jpg",
+      "title": "This is NOT the clock tower of Kyoto University",
+      "author": "Kouji HORITA",
+      "license": "CC BY-SA 2.0",
+      "url": "https://www.flickr.com/photos/62489686@N02/5764486264"
+    },
+    {
+      "file": "kobe-port.jpg",
+      "title": "Kobe Port Tower",
+      "author": "elminium",
+      "license": "CC BY 2.0",
+      "url": "https://www.flickr.com/photos/59407191@N04/10883957586"
+    },
+    {
+      "file": "osaka-garden.jpg",
+      "title": "Garden at Osaka Castle",
+      "author": "Kinchan1",
+      "license": "CC BY 2.0",
+      "url": "https://www.flickr.com/photos/43515091@N08/7732196694"
+    },
+    {
+      "file": "kansai-airport.jpg",
+      "title": "Kansai International Airport (KIX/RJBB)",
+      "author": "Hyougushi",
+      "license": "CC BY-SA 2.0",
+      "url": "https://www.flickr.com/photos/71481771@N00/227224677"
+    },
+    {
+      "file": "japanese-homework.jpg",
+      "title": "Japanese Homework",
+      "author": "mdid",
+      "license": "CC BY 2.0",
+      "url": "https://www.flickr.com/photos/58246614@N00/2951744614"
+    },
+    {
+      "file": "meiji-jingu.jpg",
+      "title": "Looking back at the large inner courtyard of Meiji Jingu",
+      "author": "shankar s.",
+      "license": "CC BY 2.0",
+      "url": "https://www.flickr.com/photos/77742560@N06/48624655493"
+    },
+    {
+      "file": "yokohama.jpg",
+      "title": "[Minato Mirai] The Failure In Blue",
+      "author": "akumach",
+      "license": "CC BY 2.0",
+      "url": "https://www.flickr.com/photos/15936147@N00/2101098436"
+    },
+    {
+      "file": "osaka-city.jpg",
+      "title": "Osaka Castle",
+      "author": "Yoshikazu TAKADA",
+      "license": "CC BY 2.0",
+      "url": "https://www.flickr.com/photos/34530295@N06/14865887360"
+    },
+    {
+      "file": "ritsumeikan.jpg",
+      "title": "立命館大学存心館時計台と衣笠山",
+      "author": "itoumak",
+      "license": "CC BY 2.0",
+      "url": "https://www.flickr.com/photos/48801759@N08/4861731752"
+    }
+  ]
+}

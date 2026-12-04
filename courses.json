@@ -1,0 +1,193 @@
+{
+  "intro": {
+    "bn": "আমাদের সব কোর্স জাপানে উচ্চশিক্ষা ও JLPT / NAT পরীক্ষার কথা মাথায় রেখে সাজানো। ক্লাসের সময়, ফি ও নতুন ব্যাচের তারিখ জানতে যোগাযোগ করুন।",
+    "en": "All our courses are designed with higher education in Japan and the JLPT / NAT exams in mind. Contact us for class times, fees and new batch dates.",
+    "ja": "すべてのコースは日本留学とJLPT・NAT試験を見据えて構成しています。授業時間・受講料・開講日はお問い合わせください。"
+  },
+  "list": [
+    {
+      "id": "n5",
+      "code": "N5",
+      "color": "red",
+      "name": {
+        "bn": "জাপানি ভাষা N5 (বেসিক)",
+        "en": "Japanese N5 (Basic)",
+        "ja": "日本語N5（初級）"
+      },
+      "duration": {
+        "bn": "৩ – ৪ মাস",
+        "en": "3 – 4 months",
+        "ja": "3〜4か月"
+      },
+      "desc": {
+        "bn": "একদম শূন্য থেকে শুরু। হিরাগানা, কাতাকানা, বেসিক কাঞ্জি, দৈনন্দিন কথোপকথন ও ব্যাকরণ।",
+        "en": "Start from zero: hiragana, katakana, basic kanji, everyday conversation and grammar.",
+        "ja": "ゼロからスタート。ひらがな・カタカナ・基本漢字・日常会話・文法。"
+      },
+      "points": [
+        {
+          "bn": "হিরাগানা ও কাতাকানা",
+          "en": "Hiragana & Katakana",
+          "ja": "ひらがな・カタカナ"
+        },
+        {
+          "bn": "বেসিক কাঞ্জি ও শব্দভাণ্ডার",
+          "en": "Basic kanji & vocabulary",
+          "ja": "基本漢字・語彙"
+        },
+        {
+          "bn": "JLPT / NAT N5 প্রস্তুতি",
+          "en": "JLPT / NAT N5 preparation",
+          "ja": "JLPT・NAT N5対策"
+        }
+      ]
+    },
+    {
+      "id": "n4",
+      "code": "N4",
+      "color": "blue",
+      "name": {
+        "bn": "জাপানি ভাষা N4",
+        "en": "Japanese N4",
+        "ja": "日本語N4"
+      },
+      "duration": {
+        "bn": "৬ মাস",
+        "en": "6 months",
+        "ja": "6か月"
+      },
+      "desc": {
+        "bn": "জাপানে স্টুডেন্ট ভিসার জন্য গুরুত্বপূর্ণ লেভেল। ব্যাকরণ, রিডিং, লিসেনিং ও মডেল টেস্ট।",
+        "en": "A key level for Japanese student visas: grammar, reading, listening and mock tests.",
+        "ja": "留学ビザに重要なレベル。文法・読解・聴解・模擬試験。"
+      },
+      "points": [
+        {
+          "bn": "ইন্টারমিডিয়েট ব্যাকরণ",
+          "en": "Intermediate grammar",
+          "ja": "初中級文法"
+        },
+        {
+          "bn": "রিডিং ও লিসেনিং",
+          "en": "Reading & listening",
+          "ja": "読解・聴解"
+        },
+        {
+          "bn": "JLPT / NAT N4 মডেল টেস্ট",
+          "en": "JLPT / NAT N4 mock tests",
+          "ja": "JLPT・NAT N4模擬試験"
+        }
+      ]
+    },
+    {
+      "id": "n3",
+      "code": "N3",
+      "color": "green",
+      "name": {
+        "bn": "জাপানি ভাষা N3",
+        "en": "Japanese N3",
+        "ja": "日本語N3"
+      },
+      "duration": {
+        "bn": "বিস্তারিত জানতে যোগাযোগ করুন",
+        "en": "Contact us for details",
+        "ja": "詳細はお問い合わせください"
+      },
+      "desc": {
+        "bn": "উচ্চতর লেভেল — জাপানে পড়াশোনা ও কাজের জন্য আরও আত্মবিশ্বাসী জাপানি ভাষা দক্ষতা।",
+        "en": "Upper-intermediate level — more confident Japanese for study and work in Japan.",
+        "ja": "中級レベル。日本での学業と仕事に自信を持てる日本語力。"
+      },
+      "points": [
+        {
+          "bn": "উচ্চতর ব্যাকরণ ও কাঞ্জি",
+          "en": "Upper-intermediate grammar & kanji",
+          "ja": "中級文法・漢字"
+        },
+        {
+          "bn": "দীর্ঘ রিডিং ও লিসেনিং",
+          "en": "Longer reading & listening",
+          "ja": "長文読解・聴解"
+        },
+        {
+          "bn": "JLPT N3 প্রস্তুতি",
+          "en": "JLPT N3 preparation",
+          "ja": "JLPT N3対策"
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "code": "会話",
+      "color": "gold",
+      "name": {
+        "bn": "স্পিকিং (কাইওয়া)",
+        "en": "Speaking (Kaiwa)",
+        "ja": "会話（Kaiwa）"
+      },
+      "duration": {
+        "bn": "বিস্তারিত জানতে যোগাযোগ করুন",
+        "en": "Contact us for details",
+        "ja": "詳細はお問い合わせください"
+      },
+      "desc": {
+        "bn": "জাপান থেকে সরাসরি CEO সুমন মুন্সির সাপোর্টে বাস্তব জাপানি কথোপকথন, ইন্টারভিউ প্রস্তুতি ও জাপানের জীবনযাত্রা।",
+        "en": "Real Japanese conversation, interview practice and life-in-Japan tips, supported directly from Japan by our CEO Suman Munshi.",
+        "ja": "日本在住のCEOシュマン・ムンシが直接サポート。実践会話・面接練習・日本の生活情報。"
+      },
+      "points": [
+        {
+          "bn": "🇯🇵 জাপান থেকে সরাসরি সাপোর্ট",
+          "en": "🇯🇵 Direct support from Japan",
+          "ja": "🇯🇵 日本から直接指導"
+        },
+        {
+          "bn": "স্কুল / ভিসা ইন্টারভিউ প্রস্তুতি",
+          "en": "School / visa interview practice",
+          "ja": "学校・ビザ面接対策"
+        },
+        {
+          "bn": "জাপানের দৈনন্দিন জীবন",
+          "en": "Daily life in Japan",
+          "ja": "日本での日常生活"
+        }
+      ]
+    }
+  ],
+  "batches": [
+    {
+      "icon": "🌅",
+      "name": {
+        "bn": "সকালের ব্যাচ",
+        "en": "Morning batch",
+        "ja": "朝クラス"
+      }
+    },
+    {
+      "icon": "☀️",
+      "name": {
+        "bn": "বিকালের ব্যাচ",
+        "en": "Afternoon batch",
+        "ja": "午後クラス"
+      }
+    },
+    {
+      "icon": "💻",
+      "name": {
+        "bn": "অনলাইন ব্যাচ",
+        "en": "Online batch",
+        "ja": "オンラインクラス"
+      }
+    }
+  ],
+  "batch_note": {
+    "bn": "ক্লাসের সময় ও নতুন ব্যাচের তারিখ জানতে যোগাযোগ করুন।",
+    "en": "Contact us for class times and new batch dates.",
+    "ja": "授業時間・開講日はお問い合わせください。"
+  },
+  "certificate": {
+    "bn": "প্রতিটি কোর্স সফলভাবে শেষ করলে জিরো টু গেইন এডুকেশনের পক্ষ থেকে সার্টিফিকেট দেওয়া হয়।",
+    "en": "Every student who completes a course receives a certificate from Zero To Gain Education.",
+    "ja": "各コース修了者にはZero To Gain Educationより修了証書を発行します。"
+  }
+}

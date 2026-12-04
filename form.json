@@ -1,0 +1,304 @@
+{
+  "title": {
+    "bn": "অনলাইনে আবেদন / যোগাযোগ",
+    "en": "Apply online / Contact us",
+    "ja": "オンライン申込・お問い合わせ"
+  },
+  "fields": [
+    {
+      "name": "Name",
+      "type": "text",
+      "required": true,
+      "full": false,
+      "label": {
+        "bn": "পূর্ণ নাম",
+        "en": "Full name",
+        "ja": "氏名"
+      },
+      "placeholder": "",
+      "options": []
+    },
+    {
+      "name": "Phone",
+      "type": "tel",
+      "required": true,
+      "full": false,
+      "label": {
+        "bn": "মোবাইল / WhatsApp নম্বর",
+        "en": "Mobile / WhatsApp number",
+        "ja": "携帯 / WhatsApp番号"
+      },
+      "placeholder": "01XXXXXXXXX",
+      "options": []
+    },
+    {
+      "name": "email",
+      "type": "email",
+      "required": false,
+      "full": false,
+      "label": {
+        "bn": "ইমেইল (ঐচ্ছিক)",
+        "en": "Email (optional)",
+        "ja": "メール（任意）"
+      },
+      "placeholder": "",
+      "options": []
+    },
+    {
+      "name": "District",
+      "type": "text",
+      "required": false,
+      "full": false,
+      "label": {
+        "bn": "জেলা / ঠিকানা",
+        "en": "District / address",
+        "ja": "地区・住所"
+      },
+      "placeholder": "",
+      "options": []
+    },
+    {
+      "name": "Education",
+      "type": "select",
+      "required": false,
+      "full": false,
+      "label": {
+        "bn": "শিক্ষাগত যোগ্যতা",
+        "en": "Education",
+        "ja": "最終学歴"
+      },
+      "placeholder": "",
+      "options": [
+        {
+          "bn": "SSC",
+          "en": "SSC",
+          "ja": "SSC"
+        },
+        {
+          "bn": "HSC",
+          "en": "HSC",
+          "ja": "HSC"
+        },
+        {
+          "bn": "ডিপ্লোমা",
+          "en": "Diploma",
+          "ja": "ディプロマ"
+        },
+        {
+          "bn": "স্নাতক (অনার্স / ডিগ্রি)",
+          "en": "Bachelor's degree",
+          "ja": "学士"
+        },
+        {
+          "bn": "স্নাতকোত্তর",
+          "en": "Master's degree",
+          "ja": "修士"
+        },
+        {
+          "bn": "অন্যান্য",
+          "en": "Other",
+          "ja": "その他"
+        }
+      ]
+    },
+    {
+      "name": "Interested in",
+      "type": "select",
+      "required": true,
+      "full": false,
+      "label": {
+        "bn": "আপনি কিসে আগ্রহী?",
+        "en": "What are you interested in?",
+        "ja": "ご希望の内容"
+      },
+      "placeholder": "",
+      "options": [
+        {
+          "bn": "🤝 ফ্রি কাউন্সেলিং / পরামর্শ",
+          "en": "🤝 Free counselling / advice",
+          "ja": "🤝 無料カウンセリング"
+        },
+        {
+          "bn": "জাপানি ভাষা N5 (বেসিক)",
+          "en": "Japanese N5 (Basic)",
+          "ja": "日本語N5（初級）"
+        },
+        {
+          "bn": "জাপানি ভাষা N4",
+          "en": "Japanese N4",
+          "ja": "日本語N4"
+        },
+        {
+          "bn": "জাপানি ভাষা N3",
+          "en": "Japanese N3",
+          "ja": "日本語N3"
+        },
+        {
+          "bn": "স্পিকিং (কাইওয়া)",
+          "en": "Speaking (Kaiwa)",
+          "ja": "会話（Kaiwa）"
+        },
+        {
+          "bn": "🇯🇵 জাপান স্টুডেন্ট ভিসা",
+          "en": "🇯🇵 Japan student visa",
+          "ja": "🇯🇵 日本留学ビザ"
+        },
+        {
+          "bn": "🇨🇳 চায়না — ডিপ্লোমা",
+          "en": "🇨🇳 China — Diploma",
+          "ja": "🇨🇳 中国 — ディプロマ"
+        },
+        {
+          "bn": "🇨🇳 চায়না — ব্যাচেলর",
+          "en": "🇨🇳 China — Bachelor's",
+          "ja": "🇨🇳 中国 — 学士"
+        },
+        {
+          "bn": "🇨🇳 চায়না — মাস্টার্স",
+          "en": "🇨🇳 China — Master's",
+          "ja": "🇨🇳 中国 — 修士"
+        },
+        {
+          "bn": "🇨🇳 চায়না — স্কলারশিপ",
+          "en": "🇨🇳 China — Scholarship",
+          "ja": "🇨🇳 中国 — 奨学金"
+        },
+        {
+          "bn": "💼 জব ভিসা — ESD / SSW / ইন্টারন্যাশনাল (পার্টনারের মাধ্যমে)",
+          "en": "💼 Work visa — ESD / SSW / international (through partners)",
+          "ja": "💼 就労ビザ — 育成就労・特定技能ほか（提携先経由）"
+        }
+      ]
+    },
+    {
+      "name": "Batch / Service",
+      "type": "radio",
+      "required": false,
+      "full": true,
+      "label": {
+        "bn": "পছন্দের ব্যাচ বা সেবা",
+        "en": "Preferred batch or service",
+        "ja": "希望クラス・サービス"
+      },
+      "placeholder": "",
+      "options": [
+        {
+          "bn": "🌅 সকালের ব্যাচ",
+          "en": "🌅 Morning batch",
+          "ja": "🌅 朝クラス"
+        },
+        {
+          "bn": "☀️ বিকালের ব্যাচ",
+          "en": "☀️ Afternoon batch",
+          "ja": "☀️ 午後クラス"
+        },
+        {
+          "bn": "💻 অনলাইন ব্যাচ",
+          "en": "💻 Online batch",
+          "ja": "💻 オンラインクラス"
+        },
+        {
+          "bn": "🤝 ফ্রি কাউন্সেলিং / পরামর্শ",
+          "en": "🤝 Free counselling / advice",
+          "ja": "🤝 無料カウンセリング"
+        }
+      ]
+    },
+    {
+      "name": "IELTS / MOI",
+      "type": "select",
+      "required": false,
+      "full": false,
+      "label": {
+        "bn": "IELTS / MOI আছে? (চায়নার জন্য)",
+        "en": "Do you have IELTS / MOI? (for China)",
+        "ja": "IELTS・MOIの有無（中国留学）"
+      },
+      "placeholder": "",
+      "options": [
+        {
+          "bn": "প্রযোজ্য নয়",
+          "en": "Not applicable",
+          "ja": "該当なし"
+        },
+        {
+          "bn": "IELTS আছে",
+          "en": "I have IELTS",
+          "ja": "IELTSあり"
+        },
+        {
+          "bn": "MOI আছে",
+          "en": "I have MOI",
+          "ja": "MOIあり"
+        },
+        {
+          "bn": "এখনো নেই",
+          "en": "Not yet",
+          "ja": "まだない"
+        }
+      ]
+    },
+    {
+      "name": "Preferred contact",
+      "type": "select",
+      "required": false,
+      "full": false,
+      "label": {
+        "bn": "কীভাবে যোগাযোগ করব?",
+        "en": "How should we contact you?",
+        "ja": "ご希望の連絡方法"
+      },
+      "placeholder": "",
+      "options": [
+        {
+          "bn": "WhatsApp",
+          "en": "WhatsApp",
+          "ja": "WhatsApp"
+        },
+        {
+          "bn": "ফোন কল",
+          "en": "Phone call",
+          "ja": "電話"
+        },
+        {
+          "bn": "ইমেইল",
+          "en": "Email",
+          "ja": "メール"
+        },
+        {
+          "bn": "Facebook Messenger",
+          "en": "Facebook Messenger",
+          "ja": "Facebook Messenger"
+        }
+      ]
+    },
+    {
+      "name": "Message",
+      "type": "textarea",
+      "required": false,
+      "full": true,
+      "label": {
+        "bn": "আপনার প্রশ্ন বা বার্তা",
+        "en": "Your question or message",
+        "ja": "ご質問・メッセージ"
+      },
+      "placeholder": "",
+      "options": []
+    }
+  ],
+  "send_email": {
+    "bn": "📧 আবেদন জমা দিন",
+    "en": "📧 Submit application",
+    "ja": "📧 送信する"
+  },
+  "send_whatsapp": {
+    "bn": "WhatsApp-এ পাঠান",
+    "en": "Send on WhatsApp",
+    "ja": "WhatsAppで送る"
+  },
+  "privacy": {
+    "bn": "🔒 আপনার তথ্য শুধু ভর্তি ও যোগাযোগের কাজে ব্যবহার হবে। জমা দিলে তথ্য সরাসরি জিরো টু গেইন এডুকেশনের অফিসিয়াল ইমেইলে চলে যাবে।",
+    "en": "🔒 Your information is used only for admission and contacting you. It goes directly to Zero To Gain Education's official email.",
+    "ja": "🔒 ご入力の情報は入学手続きとご連絡のみに使用し、ZTGの公式メールに直接届きます。"
+  }
+}

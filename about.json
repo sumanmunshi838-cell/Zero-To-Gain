@@ -1,0 +1,168 @@
+{
+  "intro_title": {
+    "bn": "জিরো টু গেইন এডুকেশন সম্পর্কে",
+    "en": "About Zero To Gain Education",
+    "ja": "Zero To Gain Educationについて"
+  },
+  "intro": {
+    "bn": "জিরো টু গেইন এডুকেশন (ZTG) বিদেশে উচ্চশিক্ষা বিষয়ক একটি এডুকেশন কনসালটেন্সি ও জাপানি ভাষা শিক্ষা প্রতিষ্ঠান। আমরা বর্তমানে জাপানে উচ্চশিক্ষাকে প্রধান লক্ষ্য রেখে কাজ করছি — জাপানি ভাষা শেখানো থেকে শুরু করে জাপানের ল্যাঙ্গুয়েজ স্কুল, কলেজ ও বিশ্ববিদ্যালয়ে ভর্তি এবং স্টুডেন্ট ভিসার পুরো প্রক্রিয়ায় শিক্ষার্থীদের পাশে থাকি। পাশাপাশি চায়নায় ডিপ্লোমা, ব্যাচেলর ও মাস্টার্স প্রোগ্রামে ভর্তি ও স্কলারশিপের আবেদনেও সহায়তা করি।\n\nআমরা লক্ষ করেছি, সঠিক তথ্য ও নির্ভরযোগ্য পরামর্শের অভাবে আমাদের দেশের অনেক মেধাবী শিক্ষার্থী বিদেশে উচ্চশিক্ষার সুযোগ হারায়, আবার অনেকে অবৈধ ও ঝুঁকিপূর্ণ পথে বিদেশে গিয়ে বিপদের সম্মুখীন হয়। এই বাস্তবতা বদলানোর লক্ষ্যে চেয়ারম্যান জনাব সিরাজ মুন্সির দিকনির্দেশনায় এবং জাপানে বসবাসরত প্রধান নির্বাহী কর্মকর্তা সুমন মুন্সির পরিচালনায় ২০২৬ সালের আগস্টে জিরো টু গেইন এডুকেশনের যাত্রা শুরু।\n\nপ্রথম ধাপে আমরা জাপান ও চায়নায় শিক্ষার্থী পাঠানো নিয়ে কাজ করছি। ভবিষ্যতে ধাপে ধাপে বিশ্বের বিভিন্ন দেশে উচ্চশিক্ষার জন্য পরামর্শ, ভর্তি সহায়তা ও ভিসা প্রসেসিং নিয়ে কাজ করার পরিকল্পনা রয়েছে, ইনশাআল্লাহ।",
+    "en": "Zero To Gain Education (ZTG) is an education consultancy specializing in higher education abroad and a Japanese language institute. Our main focus today is higher education in Japan — from teaching Japanese to supporting students through admission to Japanese language schools, colleges and universities and the full student visa process. We also help students apply to diploma, bachelor's and master's programmes and scholarships in China.\n\nWe have seen many talented students in Bangladesh miss the chance of studying abroad for lack of reliable information and honest guidance, while others take illegal and risky routes abroad and face serious danger. To change this, Zero To Gain Education began in August 2026 under the guidance of our Chairman, Mr. Siraj Munshi, and the management of our CEO, Suman Munshi, who lives in Japan.\n\nWe currently work with students going to Japan and China. Step by step, we plan to expand our counselling, admission support and visa processing to more countries around the world.",
+    "ja": "Zero To Gain Education（ZTG）は、海外留学の教育コンサルタント兼日本語教育機関です。現在は日本留学を中心に、日本語教育から日本語学校・専門学校・大学への入学、留学ビザ手続きまで一貫してサポートしています。また、中国のディプロマ・学士・修士課程への出願や奨学金申請もサポートしています。\n\nバングラデシュでは、正しい情報と信頼できるアドバイスがないために海外進学の機会を逃す学生や、不法で危険なルートで渡航し危険にさらされる人が少なくありません。この現実を変えるため、会長シラージ・ムンシの指導のもと、日本在住のCEOシュマン・ムンシの運営により、2026年8月にZTGはスタートしました。\n\n現在は日本と中国への留学を中心に活動しています。今後は段階的に、世界のさまざまな国への留学相談・入学サポート・ビザ手続きへと活動を広げていく予定です。"
+  },
+  "mission_title": {
+    "bn": "আমাদের লক্ষ্য ও উদ্দেশ্য",
+    "en": "Our Mission & Goals",
+    "ja": "私たちの使命と目標"
+  },
+  "mission": {
+    "bn": "স্বচ্ছ পরামর্শ ও স্বচ্ছ প্রক্রিয়ায়, বৈধ পথে বিদেশে উচ্চশিক্ষা — নিরাপদ ভবিষ্যতের লক্ষ্যে। এক নতুন পৃথিবী, এক নতুন বাংলাদেশ।",
+    "en": "Higher education abroad through legal routes, honest guidance and a transparent process — for a safe future. A new world, a new Bangladesh.",
+    "ja": "誠実なアドバイスと透明な手続きで、正規のルートによる海外留学を。安全な未来へ。新しい世界、新しいバングラデシュへ。"
+  },
+  "goals": [
+    {
+      "icon": "🎓",
+      "title": {
+        "bn": "উচ্চশিক্ষার আগ্রহ তৈরি",
+        "en": "Inspire higher education",
+        "ja": "進学への意欲を育てる"
+      },
+      "text": {
+        "bn": "আমাদের অঞ্চল তথা সারা বাংলাদেশের শিক্ষার্থীদের মধ্যে বিদেশে উচ্চশিক্ষার আগ্রহ তৈরি করা।",
+        "en": "Inspire students in our region and across Bangladesh to pursue higher education abroad.",
+        "ja": "地域そしてバングラデシュ全国の学生に、海外進学への関心を広げます。"
+      }
+    },
+    {
+      "icon": "🤝",
+      "title": {
+        "bn": "স্বচ্ছ পরামর্শ ও প্রক্রিয়া",
+        "en": "Transparent guidance & process",
+        "ja": "誠実な相談と透明な手続き"
+      },
+      "text": {
+        "bn": "সঠিক তথ্য, স্বচ্ছ পরামর্শ ও স্বচ্ছ প্রক্রিয়ার মাধ্যমে শিক্ষার্থীদের বিদেশে উচ্চশিক্ষার পথে সহায়তা করা।",
+        "en": "Guide students toward higher education abroad with accurate information, honest advice and a transparent process.",
+        "ja": "正しい情報、誠実な助言、透明な手続きで留学をサポートします。"
+      }
+    },
+    {
+      "icon": "🛡️",
+      "title": {
+        "bn": "বৈধ পথে, নিরাপদ ভবিষ্যৎ",
+        "en": "Legal routes, a safe future",
+        "ja": "正規ルートで安全な未来を"
+      },
+      "text": {
+        "bn": "অবৈধ পথে বিদেশে গিয়ে অনেকেই বিপদের সম্মুখীন হচ্ছেন। আমরা চাই সবাই বৈধ পথে বিদেশে যাক এবং একটি নিরাপদ ভবিষ্যৎ গড়ুক।",
+        "en": "Many people face danger after going abroad illegally. We want everyone to go abroad legally and build a safe future.",
+        "ja": "不法な渡航で危険にさらされる人が多くいます。私たちは、誰もが正規のルートで渡航し、安全な未来を築けるよう願っています。"
+      }
+    },
+    {
+      "icon": "🌏",
+      "title": {
+        "bn": "দেশ ও বিশ্বের উন্নয়নে ভূমিকা",
+        "en": "Contribute at home and worldwide",
+        "ja": "母国と世界の発展へ"
+      },
+      "text": {
+        "bn": "আমাদের লক্ষ্য — দেশের ছাত্রছাত্রীরা বিদেশে উচ্চশিক্ষা নিয়ে বাংলাদেশ তথা বৈশ্বিক উন্নয়নে নিজেদের ভূমিকা রাখবে।",
+        "en": "Our goal is for Bangladeshi students to study abroad and play their part in the development of Bangladesh and the world.",
+        "ja": "バングラデシュの学生が海外で学び、母国と世界の発展に貢献することが私たちの目標です。"
+      }
+    },
+    {
+      "icon": "🌱",
+      "title": {
+        "bn": "এক নতুন বাংলাদেশ",
+        "en": "A new Bangladesh",
+        "ja": "新しいバングラデシュへ"
+      },
+      "text": {
+        "bn": "শিক্ষিত, দক্ষ ও আত্মবিশ্বাসী প্রজন্মের হাত ধরে আমরা চাই এক নতুন পৃথিবী, এক নতুন বাংলাদেশ।",
+        "en": "Through an educated, skilled and confident generation, we hope for a new world and a new Bangladesh.",
+        "ja": "教育と技能、そして自信を身につけた新しい世代とともに、新しい世界、新しいバングラデシュを目指します。"
+      }
+    },
+    {
+      "icon": "💙",
+      "title": {
+        "bn": "সততার সাথে কাজ",
+        "en": "Working with honesty",
+        "ja": "誠実に取り組む"
+      },
+      "text": {
+        "bn": "আমাদের মাধ্যমে আপনি স্বচ্ছ প্রক্রিয়ায় বিদেশে উচ্চশিক্ষার পথে এগোতে পারবেন। সততা ও আন্তরিকতার সাথে কাজ করতে আমরা অঙ্গীকারবদ্ধ, ইনশাআল্লাহ।",
+        "en": "With us, you can pursue higher education abroad through a transparent process. We are committed to working with honesty and integrity.",
+        "ja": "透明な手続きで海外留学を目指せます。私たちは誠実さと責任をもって取り組むことをお約束します。"
+      }
+    }
+  ],
+  "chairman": {
+    "name": {
+      "bn": "জনাব সিরাজ মুন্সি",
+      "en": "Mr. Siraj Munshi",
+      "ja": "シラージ・ムンシ"
+    },
+    "role": {
+      "bn": "চেয়ারম্যান · প্রধান দিকনির্দেশক",
+      "en": "Chairman · Chief Mentor",
+      "ja": "会長／最高顧問"
+    },
+    "photo": "/img/team/chairman-siraj-munshi.jpg",
+    "message": {
+      "bn": "আসসালামু আলাইকুম।\n\nআমি দীর্ঘদিন ধরে দেখেছি, আমাদের অঞ্চল তথা সারা দেশের অনেক মেধাবী ছেলেমেয়ে শুধু সঠিক তথ্য আর দিকনির্দেশনার অভাবে উচ্চশিক্ষার সুযোগ হারায়। আবার অনেকে ভালো ভবিষ্যতের আশায় অবৈধ ও ঝুঁকিপূর্ণ পথে বিদেশে যাওয়ার চেষ্টা করে — যার পরিণাম অনেক সময় খুবই কষ্টের।\n\nএই বাস্তবতা বদলানোর স্বপ্ন থেকেই আমরা জিরো টু গেইন এডুকেশন শুরু করেছি। আমাদের বিশ্বাস, শিক্ষাই সবচেয়ে নিরাপদ ও সম্মানের পথ। আমরা চাই আমাদের সন্তানেরা ভাষা শিখে, বৈধ পথে বিদেশে উচ্চশিক্ষা নিক, জ্ঞান অর্জন করুক এবং সেই জ্ঞান দিয়ে দেশ ও সমাজের জন্য ভালো কিছু করুক।\n\nঅভিভাবক ও শিক্ষার্থীদের প্রতি আমার অনুরোধ — যেকোনো প্রশ্ন নিয়ে নিঃসংকোচে আমাদের অফিসে আসুন। সততা ও আন্তরিকতার সাথে আমরা আপনার পাশে থাকব, ইনশাআল্লাহ।",
+      "en": "Assalamu Alaikum.\n\nFor many years I have seen talented young people in our region and across the country miss the chance of higher education simply because they lacked the right information and guidance. Others, hoping for a better future, try to go abroad through illegal and risky routes — often with painful consequences.\n\nWe started Zero To Gain Education with the dream of changing this reality. We believe education is the safest and most honourable path. We want our young people to learn languages, go abroad legally for higher education, gain knowledge, and use that knowledge to do good for our country and society.\n\nTo parents and students: please come to our office with any question, without hesitation. We will stand beside you with honesty and sincerity, Insha'Allah.",
+      "ja": "アッサラーム・アライクム。\n\n私は長年、地域そして全国の多くの優秀な若者が、正しい情報と指導がないために進学の機会を逃している姿を見てきました。また、より良い未来を求めて、不法で危険なルートで海外へ渡ろうとする若者もいます。その結果は、しばしば非常につらいものです。\n\nこの現実を変えたいという思いから、私たちはZero To Gain Educationを立ち上げました。教育こそが最も安全で誇りある道だと信じています。若者が語学を学び、正規のルートで海外に進学し、知識を得て、その力で国と社会に貢献してほしいと願っています。\n\n保護者と学生の皆様、どんなご質問でも遠慮なく事務所へお越しください。誠実に、心を込めてサポートいたします。"
+    },
+    "email": "ztgeducation@gmail.com",
+    "phone": "",
+    "facebook": "",
+    "phone_display": "",
+    "whatsapp": ""
+  },
+  "ceo": {
+    "name": {
+      "bn": "সুমন মুন্সি",
+      "en": "Suman Munshi",
+      "ja": "シュマン・ムンシ"
+    },
+    "role": {
+      "bn": "প্রধান নির্বাহী কর্মকর্তা (CEO) · জাপান",
+      "en": "Chief Executive Officer (CEO) · Japan",
+      "ja": "最高経営責任者（CEO）／日本在住"
+    },
+    "photo": "/img/team/ceo-suman-munshi.jpg",
+    "facebook": "https://www.facebook.com/share/1JXLH3WT8v/?mibextid=wwXIfr",
+    "message": {
+      "bn": "জাপানে থেকে আমি নিজের চোখে দেখেছি — সঠিক প্রস্তুতি আর ভালো জাপানি ভাষা থাকলে এখানে পড়াশোনা ও ক্যারিয়ারের সুযোগ অনেক। আবার এটাও দেখেছি, ভুল তথ্য আর প্রস্তুতির অভাবে অনেকে জাপানে এসে কষ্টে পড়ে।\n\nতাই জিরো টু গেইন এডুকেশনে আমরা প্রথম দিন থেকেই জোর দিই মজবুত জাপানি ভাষা আর সৎ পরামর্শের ওপর। স্পিকিং ক্লাসে আমি নিজে জাপান থেকে সরাসরি সাপোর্ট দিই, যাতে শিক্ষার্থীরা জাপানের বাস্তব কথা বলার ধরন আর জীবনযাত্রা সম্পর্কে আগে থেকেই প্রস্তুত হতে পারে।\n\nআমাদের লক্ষ্য খুব সহজ: শূন্য থেকে শুরু করে প্রতিটি শিক্ষার্থী যেন জাপানে তার স্বপ্নের জায়গায় পৌঁছাতে পারে — Zero to Gain।",
+      "en": "Living in Japan, I have seen with my own eyes that with the right preparation and good Japanese, there are great opportunities here for study and careers. I have also seen many people struggle after arriving because of wrong information and poor preparation.\n\nThat is why, at Zero To Gain Education, we focus from day one on strong Japanese and honest advice. I personally support our speaking classes directly from Japan, so students are ready for real Japanese conversation and daily life before they arrive.\n\nOur goal is simple: that every student, starting from zero, reaches their dream in Japan — Zero to Gain.",
+      "ja": "日本に住む私は、正しい準備としっかりした日本語力があれば、日本には学びとキャリアの大きなチャンスがあることを実感しています。一方で、誤った情報や準備不足のために来日後に苦労する人も多く見てきました。\n\nだからこそZTGでは、初日からしっかりした日本語と誠実なアドバイスを大切にしています。会話クラスは私自身が日本から直接サポートし、学生が来日前から本物の日本語会話と日本の生活に備えられるようにしています。\n\n私たちの目標はシンプルです。ゼロから始めた一人ひとりが、日本で夢をかなえること — Zero to Gain。"
+    },
+    "phone": "+819062182554",
+    "phone_display": "+81 90-6218-2554",
+    "whatsapp": "+819062182554",
+    "email": "ztgeducation@gmail.com"
+  },
+  "instructor_title": {
+    "bn": "জাপানি ভাষা ইন্সট্রাক্টর",
+    "en": "Japanese Language Instructor",
+    "ja": "日本語講師"
+  },
+  "instructor_text": {
+    "bn": "অভিজ্ঞ ইন্সট্রাক্টরের তত্ত্বাবধানে নিয়মিত ক্লাস, অনুশীলন ও মডেল টেস্ট।",
+    "en": "Regular classes, practice and mock tests under the guidance of experienced instructors.",
+    "ja": "講師の指導による定期授業・練習・模擬試験。"
+  },
+  "governance_title": {
+    "bn": "প্রতিষ্ঠান পরিচালনা",
+    "en": "How ZTG is led",
+    "ja": "運営体制"
+  },
+  "governance": {
+    "bn": "চেয়ারম্যান জনাব সিরাজ মুন্সি এই প্রতিষ্ঠানের প্রধান দিকনির্দেশক ও পথপ্রদর্শক। প্রতিষ্ঠানের সার্বিক পরিচালনার দায়িত্বে আছেন প্রধান নির্বাহী কর্মকর্তা (CEO) সুমন মুন্সি। চেয়ারম্যান তাঁকে প্রতিষ্ঠানের সকল কার্যক্রম পরিচালনার পূর্ণ দায়িত্ব ও অনুমতি প্রদান করেছেন।",
+    "en": "Chairman Mr. Siraj Munshi is the chief mentor and guide of the institution. Overall management is led by CEO Suman Munshi, to whom the Chairman has given full responsibility and authority to carry out all activities of the institution.",
+    "ja": "会長シラージ・ムンシは当機関の最高顧問として、運営の方針を示しています。運営全般はCEOシュマン・ムンシが担っており、会長は当機関のすべての業務を遂行する責任と権限をCEOに委ねています。"
+  }
+}

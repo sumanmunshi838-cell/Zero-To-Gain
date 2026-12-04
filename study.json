@@ -1,0 +1,236 @@
+{
+  "intro": {
+    "bn": "জাপান — নিরাপদ দেশ, বিশ্বমানের শিক্ষা আর পড়াশোনার পাশাপাশি পার্ট-টাইম কাজের নিয়মতান্ত্রিক সুযোগ। সঠিক প্রস্তুতি নিয়ে জাপানের ল্যাঙ্গুয়েজ স্কুল, কলেজ (সেনমন গাক্কো) ও বিশ্ববিদ্যালয়ে ভর্তির পুরো প্রক্রিয়ায় আমরা আপনাকে সাহায্য করি।",
+    "en": "Japan offers safety, world-class education and regulated part-time work opportunities for students. We help you through the whole process of admission to Japanese language schools, vocational colleges (senmon gakko) and universities.",
+    "ja": "日本は安全で、世界水準の教育と、留学生の資格外活動（アルバイト）制度がある国です。日本語学校・専門学校・大学への入学手続きをすべてサポートします。"
+  },
+  "steps": [
+    {
+      "title": {
+        "bn": "ফ্রি কাউন্সেলিং",
+        "en": "Free counselling",
+        "ja": "無料カウンセリング"
+      },
+      "text": {
+        "bn": "আপনার পড়াশোনা, লক্ষ্য ও বাজেট বুঝে সঠিক পরিকল্পনা।",
+        "en": "We understand your education, goals and budget and plan the right path.",
+        "ja": "学歴・目標・予算に合わせて計画を立てます。"
+      }
+    },
+    {
+      "title": {
+        "bn": "জাপানি ভাষা শিক্ষা",
+        "en": "Learn Japanese",
+        "ja": "日本語学習"
+      },
+      "text": {
+        "bn": "N5 / N4 লেভেল পর্যন্ত প্রস্তুতি — আবেদনের মূল ভিত্তি।",
+        "en": "Reach N5 / N4 level — the foundation of your application.",
+        "ja": "N5・N4レベルまで準備。出願の基礎です。"
+      }
+    },
+    {
+      "title": {
+        "bn": "প্রতিষ্ঠান নির্বাচন",
+        "en": "Choose a school",
+        "ja": "学校選び"
+      },
+      "text": {
+        "bn": "আপনার জন্য উপযুক্ত ল্যাঙ্গুয়েজ স্কুল, কলেজ বা বিশ্ববিদ্যালয় ও সেশন (ইনটেক) বাছাই।",
+        "en": "Select the right language school, college or university and intake.",
+        "ja": "最適な日本語学校・専門学校・大学と入学時期を選びます。"
+      }
+    },
+    {
+      "title": {
+        "bn": "ডকুমেন্ট প্রস্তুতি ও আবেদন",
+        "en": "Document preparation & application",
+        "ja": "書類準備・出願"
+      },
+      "text": {
+        "bn": "কোন কোন কাগজপত্র লাগবে তার পরামর্শ, সংগ্রহ ও সাজাতে সহায়তা, যাচাই এবং সঠিকভাবে আবেদন জমা।",
+        "en": "Advice on which documents you need, help gathering and organising them, checking, and submitting the application correctly.",
+        "ja": "必要書類のアドバイス、収集・整理のサポート、確認、そして正確な出願。"
+      }
+    },
+    {
+      "title": {
+        "bn": "COE (সার্টিফিকেট অব এলিজিবিলিটি)",
+        "en": "COE (Certificate of Eligibility)",
+        "ja": "在留資格認定証明書（COE）"
+      },
+      "text": {
+        "bn": "জাপানের ইমিগ্রেশন থেকে COE পাওয়া পর্যন্ত ফলো-আপ।",
+        "en": "Follow-up until Japanese immigration issues your COE.",
+        "ja": "入管からCOEが交付されるまでフォローします。"
+      }
+    },
+    {
+      "title": {
+        "bn": "ভিসা ও যাত্রার প্রস্তুতি",
+        "en": "Visa & departure",
+        "ja": "ビザ・渡航準備"
+      },
+      "text": {
+        "bn": "দূতাবাসে ভিসা আবেদন, প্রি-ডিপারচার ব্রিফিং ও জাপান যাত্রা।",
+        "en": "Embassy visa application, pre-departure briefing and your flight to Japan.",
+        "ja": "大使館でのビザ申請、渡航前説明、そして日本へ。"
+      }
+    }
+  ],
+  "docs_title": {
+    "bn": "সাধারণত যে কাগজপত্র লাগে",
+    "en": "Documents usually required",
+    "ja": "主な必要書類"
+  },
+  "docs": [
+    {
+      "bn": "বৈধ পাসপোর্ট",
+      "en": "Valid passport",
+      "ja": "有効なパスポート"
+    },
+    {
+      "bn": "SSC / HSC / স্নাতক সার্টিফিকেট ও মার্কশিট",
+      "en": "SSC / HSC / degree certificates & transcripts",
+      "ja": "SSC・HSC・学位の証明書と成績証明書"
+    },
+    {
+      "bn": "জাপানি ভাষা শিক্ষার সার্টিফিকেট (JLPT / NAT / কোর্স সার্টিফিকেট)",
+      "en": "Japanese language certificate (JLPT / NAT / course certificate)",
+      "ja": "日本語学習証明（JLPT・NAT・修了証）"
+    },
+    {
+      "bn": "জন্ম নিবন্ধন ও জাতীয় পরিচয়পত্র",
+      "en": "Birth registration & national ID",
+      "ja": "出生登録証・国民ID"
+    },
+    {
+      "bn": "স্পন্সরের আর্থিক কাগজপত্র (ব্যাংক স্টেটমেন্ট, আয়ের প্রমাণ)",
+      "en": "Sponsor's financial documents (bank statement, proof of income)",
+      "ja": "経費支弁者の資金証明（残高・収入証明）"
+    },
+    {
+      "bn": "পাসপোর্ট সাইজ ছবি",
+      "en": "Passport-size photos",
+      "ja": "証明写真"
+    }
+  ],
+  "docs_note": {
+    "bn": "প্রতিষ্ঠান ও সেশন অনুযায়ী তালিকা ভিন্ন হতে পারে। সঠিক তালিকার জন্য আমাদের সাথে যোগাযোগ করুন।",
+    "en": "The list can differ by school and intake. Contact us for the exact list.",
+    "ja": "学校や入学時期により異なります。正確な一覧はお問い合わせください。"
+  },
+  "job_title": {
+    "bn": "কাজের ভিসায় বিদেশে যেতে চান? আমাদের পার্টনারের মাধ্যমে সহায়তা",
+    "en": "Want to go abroad on a work visa? Support through our partners",
+    "ja": "就労ビザで海外へ — 提携機関を通じたサポート"
+  },
+  "job_text": {
+    "bn": "বাংলাদেশ থেকে জাপানে কাজের ভিসায় যাওয়ার প্রধান ৩টি পথ — ১) ESD (Employment for Skill Development / ইকুসেই শুরো), যা ২০২৭ সালের এপ্রিল থেকে টেকনিক্যাল ইন্টার্ন (TITP)-এর পরিবর্তে চালু হচ্ছে; ২) SSW (স্পেসিফায়েড স্কিল্ড ওয়ার্কার); এবং ৩) ইন্টারন্যাশনাল জব ভিসা (ইঞ্জিনিয়ার / স্পেশালিস্ট ইত্যাদি)। এর যেকোনোটিতে যেতে চাইলে আমরা আপনাকে সহায়তা করতে পারব। জব ভিসা নিয়ে কাজ করে এমন আমাদের ঘনিষ্ঠ ও বিশ্বস্ত পার্টনার প্রতিষ্ঠান আছে — তাদের মাধ্যমে আমরা আপনাকে পাঠাতে বা তাদের কাছে সুপারিশ করতে পারব। জাপানি ভাষা শিক্ষা, প্রয়োজনীয় ডকুমেন্ট প্রস্তুতি ও ইন্টারভিউ প্রস্তুতিসহ সকল প্রস্তুতিতে আমরা আপনাকে সম্পূর্ণভাবে তৈরি করব এবং যাওয়া পর্যন্ত পাশে থেকে সহযোগিতা করব। বিস্তারিত জানতে সরাসরি যোগাযোগ করুন।",
+    "en": "There are 3 main routes to work in Japan from Bangladesh: 1) ESD (Employment for Skill Development), which replaces the Technical Intern Training Program (TITP) from April 2027; 2) SSW (Specified Skilled Worker); and 3) international job visas (Engineer / Specialist and others). Whichever you choose, we can help. We have close, trusted partner organisations that work on job visas — through them we can send or recommend you. We will prepare you fully — Japanese language, document preparation and interview practice — and support you all the way until you go. Contact us directly for details.",
+    "ja": "バングラデシュから日本で働く主な道は3つです。①育成就労（ESD）— 2027年4月から技能実習（TITP）に代わって始まる制度、②特定技能（SSW）、③技術・人文知識・国際業務などの就労ビザ。いずれをご希望でもサポートします。就労ビザを専門とする信頼できる提携機関を通じて、ご紹介・推薦が可能です。日本語教育、書類準備、面接練習まで万全に準備し、渡航まで寄り添ってサポートします。詳しくは直接お問い合わせください。"
+  },
+  "china_title": {
+    "bn": "চায়নায় উচ্চশিক্ষা",
+    "en": "Study in China",
+    "ja": "中国留学"
+  },
+  "china_text": {
+    "bn": "IELTS বা MOI (Medium of Instruction) সার্টিফিকেট থাকলে চায়নার বিশ্ববিদ্যালয়ে ডিপ্লোমা, ব্যাচেলর ও মাস্টার্স প্রোগ্রামে আবেদন এবং স্কলারশিপের আবেদনে আমরা সহায়তা করি।",
+    "en": "With IELTS or an MOI (Medium of Instruction) certificate, we help you apply to diploma, bachelor's and master's programmes at Chinese universities, and for scholarships.",
+    "ja": "IELTSまたはMOI（英語で教育を受けた証明）をお持ちの方は、中国の大学のディプロマ・学士・修士課程と奨学金への出願をサポートします。"
+  },
+  "disclaimer": {
+    "bn": "সঠিক ও স্বচ্ছ প্রক্রিয়ায়, নিরাপদ পথে আপনাকে শতভাগ প্রস্তুত করতে আমরা প্রতিজ্ঞাবদ্ধ। আপনার স্বপ্নপূরণে আমরা আমাদের সর্বোচ্চ চেষ্টা করব, ইনশাআল্লাহ। (ভর্তি ও ভিসার চূড়ান্ত সিদ্ধান্ত সংশ্লিষ্ট শিক্ষাপ্রতিষ্ঠান, ইমিগ্রেশন ও দূতাবাস নিয়ে থাকে।)",
+    "en": "We are committed to preparing you thoroughly through a correct, transparent and safe process, and we will do our very best to help you achieve your dream. (Final admission and visa decisions are made by the school, immigration authorities and the embassy.)",
+    "ja": "正しく透明で安全な手続きで、あなたを万全に準備することをお約束します。夢の実現に向けて全力でサポートします。（入学・ビザの最終判断は各学校、出入国在留管理庁、大使館が行います。）"
+  },
+  "china": {
+    "intro": {
+      "bn": "চায়না বর্তমানে আন্তর্জাতিক শিক্ষার্থীদের কাছে জনপ্রিয় একটি গন্তব্য — আধুনিক বিশ্ববিদ্যালয়, ইংরেজি মাধ্যমে পড়ার সুযোগ এবং বিভিন্ন স্কলারশিপ। জিরো টু গেইন এডুকেশন IELTS বা MOI থাকা শিক্ষার্থীদের চায়নার বিশ্ববিদ্যালয়ে আবেদন প্রক্রিয়ায় সহায়তা করে।",
+      "en": "China is a popular destination for international students, with modern universities, English-taught programmes and various scholarships. Zero To Gain Education helps students with IELTS or MOI apply to Chinese universities.",
+      "ja": "中国は近代的な大学、英語で学べるプログラム、さまざまな奨学金があり、留学生に人気の国です。ZTGはIELTSまたはMOIをお持ちの学生の中国の大学への出願をサポートします。"
+    },
+    "programs": [
+      {
+        "icon": "📜",
+        "title": {
+          "bn": "ডিপ্লোমা",
+          "en": "Diploma",
+          "ja": "ディプロマ"
+        },
+        "text": {
+          "bn": "SSC বা সমমান পাস করার পরই চায়নায় ডিপ্লোমা প্রোগ্রামে আবেদন করা যায়; HSC পাস শিক্ষার্থীরাও আবেদন করতে পারেন। আবেদন প্রক্রিয়ায় আমরা পূর্ণ সহায়তা করি।",
+          "en": "Students can apply for diploma programmes in China right after passing SSC (or equivalent); HSC graduates are also eligible. We support you throughout the application.",
+          "ja": "SSC（同等資格を含む）修了後すぐに中国のディプロマ課程へ出願できます。HSC修了者も出願可能です。出願手続きを全面的にサポートします。"
+        }
+      },
+      {
+        "icon": "🎓",
+        "title": {
+          "bn": "ব্যাচেলর (স্নাতক)",
+          "en": "Bachelor's degree",
+          "ja": "学士課程"
+        },
+        "text": {
+          "bn": "চায়নার বিশ্ববিদ্যালয়ে স্নাতক প্রোগ্রামে ভর্তির আবেদন সহায়তা।",
+          "en": "Application support for bachelor's programmes at Chinese universities.",
+          "ja": "中国の大学の学士課程への出願サポート。"
+        }
+      },
+      {
+        "icon": "🏛️",
+        "title": {
+          "bn": "মাস্টার্স (স্নাতকোত্তর)",
+          "en": "Master's degree",
+          "ja": "修士課程"
+        },
+        "text": {
+          "bn": "স্নাতক শেষে মাস্টার্স প্রোগ্রামে আবেদন সহায়তা।",
+          "en": "Application support for master's programmes after your bachelor's.",
+          "ja": "学士修了者向け修士課程の出願サポート。"
+        }
+      },
+      {
+        "icon": "🏅",
+        "title": {
+          "bn": "স্কলারশিপ",
+          "en": "Scholarships",
+          "ja": "奨学金"
+        },
+        "text": {
+          "bn": "যোগ্যতা অনুযায়ী বিভিন্ন স্কলারশিপের আবেদনে সহায়তা।",
+          "en": "Help applying for scholarships you are eligible for.",
+          "ja": "条件に合う奨学金への申請サポート。"
+        }
+      }
+    ],
+    "req_title": {
+      "bn": "আবেদনের প্রাথমিক যোগ্যতা",
+      "en": "Basic requirements",
+      "ja": "主な出願条件"
+    },
+    "reqs": [
+      {
+        "bn": "IELTS স্কোর অথবা MOI (Medium of Instruction) সার্টিফিকেট",
+        "en": "IELTS score or MOI (Medium of Instruction) certificate",
+        "ja": "IELTSスコアまたはMOI証明書"
+      },
+      {
+        "bn": "SSC / HSC / স্নাতক সার্টিফিকেট ও মার্কশিট",
+        "en": "SSC / HSC / degree certificates & transcripts",
+        "ja": "SSC・HSC・学位の証明書と成績証明書"
+      },
+      {
+        "bn": "বৈধ পাসপোর্ট",
+        "en": "Valid passport",
+        "ja": "有効なパスポート"
+      }
+    ],
+    "note": {
+      "bn": "প্রোগ্রাম, বিশ্ববিদ্যালয় ও স্কলারশিপ অনুযায়ী শর্ত ভিন্ন হতে পারে। স্বচ্ছ প্রক্রিয়ায় আপনার আবেদন শতভাগ সঠিকভাবে প্রস্তুত করতে আমরা প্রতিজ্ঞাবদ্ধ — সেরা সুযোগটি পেতে আমরা সর্বোচ্চ চেষ্টা করব।",
+      "en": "Requirements differ by programme, university and scholarship. We are committed to preparing your application correctly through a transparent process, and we will do our very best to help you get the best opportunity.",
+      "ja": "条件はプログラム・大学・奨学金によって異なります。透明な手続きで出願書類を万全に準備し、最良の機会を得られるよう全力でサポートします。"
+    }
+  }
+}
